@@ -15,6 +15,8 @@ Hei 常用的 Quantumult X（Qx）分流规则，存放在本仓库作备份。�
 | TikTok | `rules/TikTok.list` | 64 |
 | 微信 WeChat | `rules/WeChat.list` | 21 |
 | OpenAI（GPT） | `rules/OpenAI.list` | 55 |
+| Google | `rules/Google.list` | 863 |
+| YouTube | `rules/YouTube.list` | 190 |
 
 ## 在 Quantumult X 里使用
 
@@ -26,6 +28,10 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/TikTok.list, tag=TikTok, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/WeChat.list, tag=WeChat, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/OpenAI.list, tag=OpenAI, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/YouTube.list, tag=YouTube, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/Google.list, tag=Google, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=true
 ```
+
+注意：Google 规则覆盖面很广、包含部分 YouTube 相关域名。如果 YouTube 和 Google 想走不同策略，把 YouTube 那条放在 Google 前面。
 
 也可以在 Qx 里走「设置 → 分流 → 规则资源 → 右上角链接图标」，逐条粘贴上面的链接添加。
