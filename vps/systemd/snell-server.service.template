@@ -1,0 +1,12 @@
+# 模板：按已知 ExecStart 还原，细节待确认，以服务器上 systemctl cat snell-server 为准
+[Unit]
+Description=Snell Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/snell-server -c /etc/snell/config.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
